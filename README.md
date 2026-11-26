@@ -14,7 +14,7 @@ Marketer who builds. I turn repeatable marketing work into scripts, skills and d
 | Repo | What it does |
 |---|---|
 | [sitemap-radar](https://github.com/joostlorie-wq/sitemap-radar) | Competitor sitemap as a deployment changelog: snapshot, diff, see what they just shipped |
-| aeo-toolkit *(coming soon)* | Page audit for AI citability: structure and snippet-level checks |
+| [aeo-toolkit](https://github.com/joostlorie-wq/aeo-toolkit) | Scripts and playbook to audit and rewrite pages so AI search engines cite them |
 | marketing-dashboards *(coming soon)* | Anonymised dashboard examples for AEO and search data |
 
 ## Stack
