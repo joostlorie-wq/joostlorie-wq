@@ -23,7 +23,9 @@ Marketer who builds. I turn repeatable marketing work into scripts, skills and d
 
 | Repo | What it does |
 |---|---|
+| [seo-os](https://github.com/joostlorie-wq/seo-os) | Operating model for SEO and AEO work with Claude Code: 9 agents, pipeline, hard rules, results backlog |
 | [sitemap-radar](https://github.com/joostlorie-wq/sitemap-radar) | Competitor sitemap as a deployment changelog |
+| [ticket-radar](https://github.com/joostlorie-wq/ticket-radar) | Mine support tickets for FAQ content, with a quality gate |
 
 **Marketing ops**
 
@@ -32,6 +34,7 @@ Marketer who builds. I turn repeatable marketing work into scripts, skills and d
 | [sales-call-insights](https://github.com/joostlorie-wq/sales-call-insights) | Weekly method to turn sales calls into marketing signals |
 | [webinar-eventflow-playbook](https://github.com/joostlorie-wq/webinar-eventflow-playbook) | Set up, audit and measure a recurring webinar as an event flow |
 | [value-based-google-ads](https://github.com/joostlorie-wq/value-based-google-ads) | Steer Google Ads on customer value via CRM offline conversions |
+| [leadmagnet-pipeline](https://github.com/joostlorie-wq/leadmagnet-pipeline) | From research to a live gated lead-magnet page in five phases |
 
 ## Stack
 
